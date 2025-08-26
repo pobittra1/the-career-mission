@@ -1,0 +1,424 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    background-image: linear-gradient(to right top, #e3e2e8, #e1e0eb, #dddfee, #d9ddf2, #d4dcf5, #cbdefa, #c0e0fd, #b4e3ff, #9ee9ff, #85f0ff, #6ef6fe, #5ffbf1);
+    font-family: "Inter", sans-serif;
+}
+
+header {
+    background-color: #FFFFFF;
+    padding: 20px 40px;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navLogo {
+    font-size: 16px;
+    font-weight: bolder;
+    color: #333;
+    text-transform: capitalize;
+}
+
+.navLogo span {
+    color: #FFA500;
+}
+
+.navButton button {
+    padding: 10px 20px;
+    background-color: #FFA500;
+    color: #333;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    text-transform: capitalize;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+
+}
+
+.navButton button:hover {
+    background-color: black;
+    color: white;
+}
+
+main {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px 0px;
+    padding-bottom: 40px;
+}
+
+.heroSection {
+    background-color: #efebeb;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px 0px;
+    text-align: center;
+    padding: 20px 40px;
+    margin: 40px 0px;
+}
+
+.heroTitle {
+    font-size: 32px;
+    font-weight: 700;
+    color: #0D1321;
+}
+
+.heroSubTitle {
+    font-size: 16px;
+    font-weight: 400;
+    color: #0D1321;
+
+}
+
+.heroButton {
+    padding: 10px 20px;
+    background-color: #FFA500;
+    color: #333;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    text-transform: capitalize;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.heroButton:hover {
+    background-color: black;
+    color: white;
+}
+
+.qnaSection {
+    text-align: center;
+}
+
+.qnaTitle {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0D1321;
+    margin-bottom: 15px;
+}
+
+.qnaSubTitle {
+    font-size: 16px;
+    font-weight: 400;
+    color: #0D1321;
+
+}
+
+.qnaBanner {
+    background-color: #efebeb;
+    border-radius: 4px;
+    display: flex;
+    gap: 40px;
+    padding: 20px 40px;
+}
+
+.qnaBanner div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px 0px;
+}
+
+.qnaBannerTitle {
+    font-size: 20px;
+    font-weight: 600;
+    color: #0D1321;
+}
+
+.qnaBannerSubTitle {
+    font-size: 14px;
+    font-weight: 400;
+    color: #0D1321;
+}
+
+.qnaBannerButton {
+    width: fit-content;
+    padding: 10px 20px;
+    background-color: #FFA500;
+    color: #333;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    text-transform: capitalize;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 20px;
+    box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.qnaBannerButton:hover {
+    background-color: black;
+    color: white;
+}
+
+.inspirationSection {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px 0px;
+    text-transform: capitalize;
+}
+
+.inspirationTitle {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0D1321;
+    margin-bottom: 15px;
+    text-transform: capitalize;
+}
+
+.inspirationSubTitle {
+    width: 60%;
+    font-size: 16px;
+    font-weight: 400;
+    color: #0D1321;
+
+}
+
+.inspirationSection .iframeWrapper {
+    width: 80%;
+    margin-top: 20px;
+    padding: 15px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+}
+
+.inspirationSection iframe {
+    border-radius: 4px;
+    width: 100%;
+    height: 400px;
+}
+
+.targetSection {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+    text-transform: capitalize;
+}
+
+.targetTitle {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0D1321;
+    margin-bottom: 15px;
+    text-transform: capitalize;
+}
+
+.targetSubTitle {
+    width: 60%;
+    font-size: 16px;
+    font-weight: 400;
+    color: #0D1321;
+
+}
+
+.cards {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px 40px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-image: linear-gradient(to right top, #e3e2e8, #e1e0eb, #dddfee, #d9ddf2, #d4dcf5, #cbdefa, #c0e0fd, #b4e3ff, #9ee9ff, #85f0ff, #6ef6fe, #5ffbf1);
+    border-radius: 4px;
+    width: 250px;
+    padding: 20px;
+    text-align: left;
+    box-shadow: 0px 10px 47px -3px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.cardTitle {
+    font-size: 20px;
+    font-weight: 600;
+    color: #0D1321;
+    margin-bottom: 10px;
+}
+
+.learnMore {
+    font-size: 14px;
+    font-weight: 500;
+    color: #FFA500;
+    text-transform: capitalize;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #FFFFFF;
+    padding: 20px 40px;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #ccc;
+}
+
+footer img {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+
+
+
+
+/* responsive design */
+
+/* Tablet */
+@media (max-width: 992px) {
+    main {
+        width: 90%;
+    }
+
+    .qnaBanner {
+        flex-direction: column;
+        text-align: center;
+        flex-direction: column-reverse;
+    }
+
+    .qnaBanner div {
+        align-items: center;
+    }
+
+    .inspirationSubTitle,
+    .targetSubTitle {
+        width: 80%;
+    }
+
+    .inspirationSection .iframeWrapper {
+        width: 100%;
+    }
+
+    .cards {
+        gap: 20px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navLogo {
+        font-size: 20px;
+    }
+
+    .navButton button {
+        width: 100%;
+    }
+
+    .heroTitle {
+        font-size: 24px;
+    }
+
+    .heroSubTitle {
+        font-size: 14px;
+    }
+
+    .qnaTitle,
+    .inspirationTitle,
+    .targetTitle {
+        font-size: 22px;
+    }
+
+    .qnaSubTitle,
+    .inspirationSubTitle,
+    .targetSubTitle {
+        font-size: 14px;
+        width: 90%;
+    }
+
+    .qnaBanner {
+        padding: 20px;
+        flex-direction: column-reverse;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+
+/* Small Mobile Devices up to 425px*/
+@media (max-width: 425px) {
+    .heroTitle {
+        font-size: 20px;
+    }
+
+    .heroSubTitle {
+        font-size: 13px;
+    }
+
+    .inspirationSection iframe {
+        height: 250px;
+    }
+
+    .qnaBanner {
+        padding: 15px;
+        flex-direction: column-reverse;
+    }
+
+    .qnaBannerTitle {
+        font-size: 16px;
+    }
+
+    .qnaBannerSubTitle {
+        font-size: 12px;
+    }
+
+    .cardTitle {
+        font-size: 16px;
+    }
+
+    .iconLinks {
+        display: flex;
+        flex-direction: column;
+        gap: 12px 0px;
+    }
+}
